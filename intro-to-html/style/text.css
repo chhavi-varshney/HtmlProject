@@ -1,0 +1,60 @@
+
+    p{
+        font-family:Arial;
+        margin-top: 0px;
+        margin-bottom: 0px;
+
+    }
+    .youtube{
+        height: 30px;
+        width: 30px;
+    }
+    /* class is more priority then the element name  */
+    .video-tittle{
+        
+        font-size:18px;
+        font-weight: bold;
+        width: 300px;
+        line-height: 27px;
+        margin-bottom: 5px;
+        }
+    .view{
+        font-size: 14px;   
+        color:  rgb(96, 96, 96);
+
+    }
+    .marques{
+        font-size: 14px;
+        color:rgb(96, 96, 96) ;
+        line-height: 40px;
+        margin-top: 10px;
+        
+    }
+    .about{
+        font-size: 14px;
+        width: 280px;
+        color: rgb(96, 96, 96) ;
+        line-height: 22px;
+        margin-top: 12px;
+    }
+    .apple{
+        height: 24px;
+        width: 24px;
+    }
+    .shop{
+        color: white ;
+        background-color: rgb(243, 24, 24);
+        text-align: center;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        font-size: 14px;
+        cursor: pointer;
+        
+    }
+    .new{
+        margin-left: 7px;
+    }
+    .new:hover{
+        text-decoration: underline;
+    }
+

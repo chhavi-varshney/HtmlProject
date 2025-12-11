@@ -1,0 +1,69 @@
+
+    .subscribeButton{
+        background-color:rgb(200, 32, 32);
+        color:white;
+        border:none;
+        height:31px;
+        width:107px;
+        border-radius:2px;
+        cursor:pointer;
+        margin-right: 8px;
+        transition: opacity 0.15s;  /*it can contain the 2 value one for kis per apply krna h and second is kitna time   */
+        
+    }
+    .subscribeButton:hover{
+        opacity: 0.8; /*opacity means the faadness of the button   */
+    }
+    .subscribeButton:active{
+        opacity:0.5;
+    }
+
+    .joinButton{
+        background-color:white;
+        color:blue;
+        border-color: blue;
+        border-width: 1px;
+        height:31px;
+        width:55px;
+        cursor: pointer;
+        border-radius: 2px;
+        margin-right :8px; 
+        transition: background-color 0.15s,
+        color 1s;
+        
+    }
+    .joinButton:hover{/* hover is for whencurser is at button*/
+        background-color: blue;
+        color: white;
+    }
+    .joinButton:active{/* active is for when we click at button*/
+        opacity: 0.5;
+    }
+
+    .tweetButton{
+        background-color:rgb(9, 178, 245) ;
+        border:none;
+        height:31px;
+        color:white;
+        border-radius: 20px;
+        width: 74px;
+        cursor:pointer;
+        font-weight:bold;
+        font-size:medium;
+        transition:box-shodow 0.15s;
+        /* box-shadow: 5px 5px 10px rgba(0,0,0,0.15); 1 for horizontal shadow(right side ) 2 for vertical postion of shawdow(downside) 3 is value of blur 4 color (o o o faddedvalue ) */
+        
+    }
+    .tweetButton:hover{
+        opacity: 0.9;
+        box-shadow: 5px 5px 10px rgba(0,0,0,0.15);
+    }
+    .tweetButton:active{
+        opacity: 0.5;
+    }
+
+
+    
+
+
+

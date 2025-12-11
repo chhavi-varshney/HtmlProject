@@ -1,0 +1,95 @@
+<style>
+    .subscribeButton{
+        background-color:rgb(204, 0, 0)        ;
+        color:white;
+        border:none;
+        padding-left:14px;
+        padding-right: 14px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        border-radius:2px;
+
+        cursor:pointer;
+        margin-right: 8px;
+        transition: opacity 0.15s;  
+        vertical-align: top;
+        
+    }
+    .subscribeButton:hover{
+        opacity: 0.8; 
+    }
+    .subscribeButton:active{
+        opacity:0.5;
+    }
+
+    .joinButton{
+        background-color:white;
+        color:blue;
+        border-color: blue;
+        border-width: 1px;
+        padding-left: 15px;
+        padding-right: 15px;
+        padding-top: 9px;
+        padding-bottom: 9px;
+        
+        cursor: pointer;
+        border-radius: 2px;
+        margin-right :8px; 
+        transition: background-color 0.15s,
+        color 1s;
+        vertical-align: top;
+        
+    }
+    /* these all are padding maegin border etc are in the css box model */
+    /* css box model --> how much space an element take up and how far it is away from other element  */
+    .joinButton:hover{
+        background-color: blue;
+        color: white;
+    }
+    .joinButton:active{
+        opacity: 0.5;
+    }
+
+    .tweetButton{
+        background-color:rgb(9, 178, 245) ;
+        border:none;
+        padding-left: 13px;
+        padding-right: 12px;
+        padding-top: 9px;
+        padding-bottom:9px;
+        color:white;
+        border-radius: 20px;
+        text-align: center;
+        
+        cursor:pointer;
+        font-weight:bold;
+        font-size:medium;
+        transition:box-shodow 0.15s;
+        vertical-align: top;
+    }
+    .tweetButton:hover{
+        opacity: 0.9;
+        box-shadow: 5px 5px 10px rgba(0,0,0,0.15);
+    }
+    .tweetButton:active{
+        opacity: 0.5;
+    }
+
+
+    
+</style>
+
+
+
+<button class="subscribeButton">
+    SUBSCRIBE
+</button>
+
+
+<button class="joinButton">
+    JOIN 
+</button>
+
+<button class="tweetButton">
+    Tweet
+</button>
